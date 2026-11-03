@@ -168,7 +168,7 @@
 
         <div class="related-grid">
           @for (rel of getRelatedProjects(); track rel.id) {
-            <a [routerLink]="['/proyectos', rel.slug]" class="related-card">
+            <a [routerLink]="'/proyectos/' + rel.slug + '/'" class="related-card">
               <div class="related-meta">
                 <span class="badge-tag">{{ rel.sector }}</span>
                 <span class="badge-code">{{ rel.number }}</span>
