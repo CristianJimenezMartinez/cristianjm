@@ -66,7 +66,7 @@ for (const filePath of htmlFiles) {
 
   // 3. Inject BreadcrumbList JSON-LD
   // Clean up any previously injected BreadcrumbList to guarantee fresh trailing-slash URLs
-  const existingBreadcrumbRegex = /\s*<script\s+type=["']application\/ld\+json["']>\s*\{[\s\S]*?"@type":\s*"BreadcrumbList"[\s\S]*?<\/script>/i;
+  const existingBreadcrumbRegex = /\s*<script[^>]*type=["']application\/ld\+json["'][^>]*>\s*\{[\s\S]*?"@type":\s*"BreadcrumbList"[\s\S]*?<\/script>/gi;
   content = content.replace(existingBreadcrumbRegex, '');
 
   let breadcrumbItems = [
