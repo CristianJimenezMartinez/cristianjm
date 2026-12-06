@@ -13,7 +13,7 @@ export class ProjectsService {
       slug: 'bentian-erp-bridge',
       sector: 'ERP Middleware & Local-First SaaS',
       title: 'Bentian ERP Bridge',
-      tagline: 'Middleware y conector local-first en tiempo real para Factusol ERP y tiendas online (WooCommerce y PrestaShop).',
+      tagline: 'Conector universal Local-First para 12 ERPs y TPVs locales (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y 7 en Beta) con WooCommerce, PrestaShop, Shopify, Holded, Google Shopping y Asistente IA.',
       badgeText: 'Producto Propio · SaaS en Producción',
       role: 'Fundador, Arquitecto de Software & Desarrollador Principal',
       year: '2025 – 2026',
@@ -27,9 +27,9 @@ export class ProjectsService {
       ],
       problem: 'Las pymes y distribuidores que gestionan su facturación y almacén en Factusol sufren roturas continuas de existencias entre tienda física y web, picado manual de albaranes y bloqueos concurrentes de archivo (.ldb/.laccdb) al intentar conectar Access a internet.',
       challenge: 'Exponer o consultar una base de datos Microsoft Access (.accdb) compartida en red local sin bloquear a los usuarios administrativos que facturan en la oficina, garantizando la inalterabilidad requerida por la Ley Antifraude y el reglamento Veri*Factu.',
-      solution: 'Arquitectura Local-First con agente residente Windows x64 en Node.js/TypeScript y C# nativo. Implementa un motor OLEDB de lectura no bloqueante (Share Deny None), persistencia local JSON Atómico Certificado en AppData (.tmp + reemplazo atómico y backup .bak) con cola Store-and-Forward que custodia pedidos ante cortes de fibra, y sincronización punto a punto con WooCommerce REST API y PrestaShop cifrada con TLS 1.3.',
-      description: 'Conector de escritorio Windows x64 desarrollado con Node.js/TypeScript y C#, arquitectura Local-First, motor OLEDB de ultra-baja latencia sobre Access (.accdb) y sincronización continua con WooCommerce REST API y PrestaShop.',
-      fullDescription: 'Bentian ERP Bridge es una infraestructura empresarial puente de alta resiliencia diseñada para Factusol ERP, WooCommerce y PrestaShop. Incluye servicio de escritorio en segundo plano, portal SaaS, persistencia local JSON atómico certificado con protección Anti-Wiping, deadman switch de monitorización, tolerancia a caídas de red y transacciones atómicas sobre OLEDB.',
+      solution: 'Arquitectura Local-First con agente residente Windows x64 en Node.js/TypeScript y C# nativo. Implementa motor polimórfico para 12 ERPs (5 certificados en producción —Factusol OLEDB Share Deny None, SimplyGest triple modo, Ágora POS :8984, Sage 50 y a3ERP— más 7 en Beta), persistencia local JSON Atómico Certificado en AppData (.tmp + reemplazo atómico y backup .bak) con cola Store-and-Forward, cifrado Windows DPAPI, firmas Ed25519 y sincronización TLS 1.3 con WooCommerce, PrestaShop, Shopify, Endpoint Universal, Holded, Google Shopping y Asistente IA.',
+      description: 'Conector universal Windows x64 desarrollado con Node.js/TypeScript y C#, arquitectura Local-First Multi-ERP (12 motores: Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y 7 en Beta) conectado a WooCommerce, PrestaShop, Shopify, Holded, Google Shopping y Asistente IA.',
+      fullDescription: 'Bentian ERP Bridge es una infraestructura empresarial puente Multi-ERP de alta resiliencia para 12 ERPs españoles y europeos (5 en producción + 7 en Beta) con 5 canales web/cloud (WooCommerce, PrestaShop 1.7/8/9, Shopify, Endpoint Universal Bridge y Holded), Google Shopping (Feed Merchant Center) y Asistente IA & Widget Web. Incluye persistencia JSON atómico en AppData (Anti-Wiping), puerto local 39281 Anti-CSRF, cifrado Windows DPAPI y firmas asimétricas Ed25519.',
       pillars: [
         {
           icon: 'database',
@@ -67,7 +67,7 @@ export class ProjectsService {
         'Motor de almacenamiento local JSON Atómico Certificado en %APPDATA% con protección Anti-Wiping de rutas NAS/UNC.',
         'API Central en NestJS con PostgreSQL multi-tenant y distribución de releases seguras en Hetzner Cloud.'
       ],
-      stack: ['TypeScript', 'Node.js', 'C#', 'Factusol OLEDB', 'Access (.accdb)', 'JSON Atómico (Anti-Wiping)', 'WooCommerce REST API', 'PrestaShop', 'PostgreSQL', 'Docker', 'Ed25519']
+      stack: ['TypeScript', 'Node.js', 'C#', 'Multi-ERP (12 Motores)', 'Factusol OLEDB', 'Ágora POS :8984', 'SimplyGest', 'JSON Atómico (Anti-Wiping)', 'WooCommerce', 'PrestaShop', 'Shopify', 'Windows DPAPI', 'Ed25519']
     },
     {
       id: 'suministros-rubio',
@@ -79,7 +79,7 @@ export class ProjectsService {
       badgeText: 'Caso de Producción Real',
       role: 'Arquitecto de Solución e Integrador de Sistemas',
       year: '2024 – 2026',
-      liveUrl: 'https://bridge.cristianjm.com/casos-de-exito/suministros-rubio/',
+      liveUrl: 'https://bridge.cristianjm.com/factusol-ferreterias-suministros/',
       externalUrl: 'https://www.suministrosrubio.com/',
       metrics: '+5.000 SKUs sincronizados · 0 picado manual · 100% Cero errores de stock',
       metricsList: [

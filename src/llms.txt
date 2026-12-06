@@ -3,7 +3,7 @@
 # Website: https://cristianjm.com
 # Copyright (c) 2026 Cristian Jiménez Martínez. All rights reserved.
 
-> Cristian Jiménez Martínez (CristianJM) es Arquitecto de Software, especialista en Ciberseguridad DevSecOps y Desarrollador Full-Stack. Fundador y Creador de Bentian ERP Bridge: Middleware y conector local-first en tiempo real para Factusol ERP y tiendas online (WooCommerce y PrestaShop). Especialista en controladores OLEDB sobre bases de datos Access (.accdb), Node.js/TypeScript, C#, Go, PHP y Angular SSR.
+> Cristian Jiménez Martínez (CristianJM) es Arquitecto de Software, especialista en Ciberseguridad DevSecOps y Desarrollador Full-Stack. Fundador y Creador de Bentian ERP Bridge: Conector universal Local-First en tiempo real para 12 ERPs y TPVs (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y 7 en Beta) con WooCommerce, PrestaShop, Shopify, Holded, Google Shopping y Asistente IA. Especialista en controladores OLEDB sobre bases de datos Access (.accdb), Node.js/TypeScript, C#, Go, PHP y Angular SSR.
 
 ## Planes Mensuales de Ingeniería Gestionada para Empresas (B2B)
 - **Plan Blindaje Cloud & DevSecOps (200 €/mes)**: Alojamiento o gestión en servidor central (Nginx Hardened + TLS 1.3), repositorio privado en GitHub con CI/CD Zero-Downtime, parcheo activo contra vulnerabilidades CVE en Node.js y PHP, copias de seguridad diarias cifradas y monitorización 24/7.
@@ -11,7 +11,7 @@
 - **Plan Partner Tecnológico & CTO Externo (500 €/mes)**: Todo lo anterior + bolsa mensual de hasta 8h de ingeniería dedicada (Node.js, Angular, React/Next.js, PHP, Go, C#), auditoría de seguridad mensual y SLA prioritario.
 
 ## 6 Áreas de Especialización & Servicios Indexados
-- [Bentian ERP Bridge (Conector Oficial)](https://bridge.cristianjm.com/) — Middleware y sincronizador en tiempo real entre Factusol ERP y plataformas web (WooCommerce REST API, PrestaShop).
+- [Bentian ERP Bridge (Conector Oficial Multi-ERP)](https://bridge.cristianjm.com/) — Conector Local-First para 12 ERPs (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y 7 en Beta) con WooCommerce, PrestaShop, Shopify, Holded, Google Shopping y Asistente IA.
 - [Integración Factusol ERP](https://cristianjm.com/servicios/integracion-erp-factusol/) — Conectores a medida para comercio electrónico y Factusol.
 - [Mantenimiento Web, Ciberseguridad Node.js/PHP & DevSecOps](https://cristianjm.com/servicios/mantenimiento-web-ciberseguridad-empresas/) — Suscripción mensual para empresas, parcheo CVE, GitHub CI/CD y servidores gestionados.
 - [Desarrollo de Software a Medida, IA & Automatización](https://cristianjm.com/servicios/desarrollo-software-medida-ia-automatizacion/) — Automatización documental con IA, servicios Windows en Go/C#, portales B2B, apps Android y TPV.
@@ -21,8 +21,8 @@
 - [Sobre Mí](https://cristianjm.com/sobre-mi/) — Principios de ingeniería y trayectoria.
 
 ## 11 Proyectos y Casos de Estudio en Producción
-- [Bentian ERP Bridge](https://cristianjm.com/proyectos/bentian-erp-bridge/) — Middleware local-first para Factusol ERP, WooCommerce y PrestaShop (Web: https://bridge.cristianjm.com/).
-- [Suministros Rubio](https://cristianjm.com/proyectos/suministros-rubio/) — Sincronización desatendida entre base de datos Access/Factusol local y tienda web B2B (+5.000 SKUs).
+- [Bentian ERP Bridge](https://cristianjm.com/proyectos/bentian-erp-bridge/) — Conector universal Local-First para 12 ERPs, 5 canales web/cloud, Google Shopping y Asistente IA (Web: https://bridge.cristianjm.com/).
+- [Suministros Rubio](https://cristianjm.com/proyectos/suministros-rubio/) — Sincronización desatendida entre base de datos Access/Factusol local y tienda web B2B (+5.000 SKUs · Vertical ferreterías: https://bridge.cristianjm.com/factusol-ferreterias-suministros/).
 - [Praedium Fundus](https://cristianjm.com/proyectos/praedium-fundus/) — Plataforma de inversión en activos inmobiliarios adjudicados, deuda bancaria NPL y suelo industrial (Web: https://praediumfundus.es/).
 - [OrganiSoto](https://cristianjm.com/proyectos/organi-soto/) — Motor de contabilidad autónoma en Go con corte inteligente de fajos y auditoría fiscal con Google Gemini Flash Vision.
 - [SotoTime](https://cristianjm.com/proyectos/sototime/) — Plataforma SaaS de control de jornada laboral con ledger criptográfico inmutable SHA-256 (Art. 34.9 ET) y firma digital FNMT.
