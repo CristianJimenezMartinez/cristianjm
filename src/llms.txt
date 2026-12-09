@@ -33,6 +33,16 @@
 - [Grupo Soto Automóvil](https://cristianjm.com/proyectos/grupo-soto-automovil/) — Portal B2B y CRM de movilidad comercial con numeración correlativa atómica de pedidos con Prisma transactions.
 - [VeltiaTrust](https://cristianjm.com/proyectos/veltiatrust/) — Infraestructura API eIDAS Zero-Storage de notarización digital sin almacenamiento residual.
 
+## Guías y Conectores Canónicos en Bentian ERP Bridge (bridge.cristianjm.com)
+- [Hub Multi-ERP y Cobertura España (12 ERPs · 17 CC.AA.)](https://bridge.cristianjm.com/conector-erp/) — Catálogo de 5 ERPs en producción (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP) y 7 en Beta.
+- [Conector ERP para Tienda Online](https://bridge.cristianjm.com/conector-erp-tienda-online/) — Arquitectura Local-First bidireccional sin abrir puertos.
+- [Conector Factusol PrestaShop 1.7, 8 y 9](https://bridge.cristianjm.com/factusol-prestashop/) — Webservice nativo, stock disponible DISSTO y tarifas.
+- [Conector Factusol WooCommerce](https://bridge.cristianjm.com/factusol-woocommerce/) — REST API v3 + HPOS sin bloqueos .laccdb.
+- [Factusol API REST Local en JSON](https://bridge.cristianjm.com/factusol-api-rest/) — Lectura concurrente OLEDB y pedidos atómicos.
+- [Conector Multi-ERP PrestaShop 1.7, 8 y 9](https://bridge.cristianjm.com/conector-erp-prestashop/) — Sincronización para 12 ERPs con PrestaShop.
+- [Veri*Factu en Tienda Online conectada a ERP (Patrón No-SIF)](https://bridge.cristianjm.com/verifactu-tienda-online-erp/) — Cumplimiento RD 1007/2023 y RDL 43/2026 dejando la facturación legal intacta en el ERP.
+- [Documentación Técnica Oficial de Bentian](https://bridge.cristianjm.com/docs/) — 45 manuales de ingeniería, resolución Error 3045 y cuadre fiscal.
+
 ## Contacto Directo Empresas
 - Teléfono y WhatsApp Business: +34 617 205 053 (https://wa.me/34617205053)
 - Email Corporativo: cristian@cristianjm.com

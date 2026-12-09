@@ -25,16 +25,16 @@ export class ProjectsService {
         { label: 'Seguridad Perimetral', value: '0 Puertos Abiertos' },
         { label: 'Criptografía', value: 'Ed25519 (RFC 8032)' }
       ],
-      problem: 'Las pymes y distribuidores que gestionan su facturación y almacén en Factusol sufren roturas continuas de existencias entre tienda física y web, picado manual de albaranes y bloqueos concurrentes de archivo (.ldb/.laccdb) al intentar conectar Access a internet.',
-      challenge: 'Exponer o consultar una base de datos Microsoft Access (.accdb) compartida en red local sin bloquear a los usuarios administrativos que facturan en la oficina, garantizando la inalterabilidad requerida por la Ley Antifraude y el reglamento Veri*Factu.',
+      problem: 'Las pymes y distribuidores que gestionan su facturación y almacén en ERPs locales (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y otros) sufren roturas continuas de existencias entre tienda física y web, picado manual de albaranes y bloqueos concurrentes de base de datos (.ldb/.laccdb o SQL) al intentar conectar su ERP a internet.',
+      challenge: 'Conectar 12 motores ERP/TPV heterogéneos (Microsoft Access .accdb/.mdb en red local/NAS, DBISAM .dat, SQL Server y APIs locales) sin bloquear a los usuarios administrativos que facturan en la oficina, garantizando la inalterabilidad exigida por la Ley Antifraude y Veri*Factu (patrón No-SIF).',
       solution: 'Arquitectura Local-First con agente residente Windows x64 en Node.js/TypeScript y C# nativo. Implementa motor polimórfico para 12 ERPs (5 certificados en producción —Factusol OLEDB Share Deny None, SimplyGest triple modo, Ágora POS :8984, Sage 50 y a3ERP— más 7 en Beta), persistencia local JSON Atómico Certificado en AppData (.tmp + reemplazo atómico y backup .bak) con cola Store-and-Forward, cifrado Windows DPAPI, firmas Ed25519 y sincronización TLS 1.3 con WooCommerce, PrestaShop, Shopify, Endpoint Universal, Holded, Google Shopping y Asistente IA.',
       description: 'Conector universal Windows x64 desarrollado con Node.js/TypeScript y C#, arquitectura Local-First Multi-ERP (12 motores: Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y 7 en Beta) conectado a WooCommerce, PrestaShop, Shopify, Holded, Google Shopping y Asistente IA.',
       fullDescription: 'Bentian ERP Bridge es una infraestructura empresarial puente Multi-ERP de alta resiliencia para 12 ERPs españoles y europeos (5 en producción + 7 en Beta) con 5 canales web/cloud (WooCommerce, PrestaShop 1.7/8/9, Shopify, Endpoint Universal Bridge y Holded), Google Shopping (Feed Merchant Center) y Asistente IA & Widget Web. Incluye persistencia JSON atómico en AppData (Anti-Wiping), puerto local 39281 Anti-CSRF, cifrado Windows DPAPI y firmas asimétricas Ed25519.',
       pillars: [
         {
           icon: 'database',
-          title: 'Motor OLEDB Concurrente',
-          description: 'Lectura compartida directa y no bloqueante sobre bases de datos Access (.accdb) de Factusol en red LAN/SMB/NAS sin colisiones con los usuarios de facturación.'
+          title: 'Motor Polimórfico Multi-ERP (12 ERPs)',
+          description: 'Lectura concurrente no bloqueante sobre Access (.accdb/.mdb) en LAN/SMB/NAS (Factusol), DBISAM/REST (SimplyGest), API :8984 (Ágora POS) y SQL Server WITH (NOLOCK) (Sage 50, a3ERP y 7 ERPs en Beta).'
         },
         {
           icon: 'shield-check',
@@ -48,15 +48,15 @@ export class ProjectsService {
         },
         {
           icon: 'lock',
-          title: 'Zero-Exposure & Veri*Factu',
-          description: 'Conexión punto a punto mediante HTTPS saliente sin abrir puertos en el router, firmas asimétricas Ed25519 y delegación legal en el motor certificado de Factusol.'
+          title: 'Zero-Exposure & Veri*Factu No-SIF',
+          description: 'Conexión saliente TLS 1.3 sin abrir puertos en el router, firmas asimétricas Ed25519 y patrón No-SIF para que la facturación legal permanezca íntegra en el ERP certificado.'
         }
       ],
       keyFeatures: [
-        'Lectura OLEDB de alta velocidad sobre Microsoft Access (.accdb) versiones 2018 a 2026.',
+        'Motor polimórfico para 5 ERPs en producción (Factusol 2018–2026, SimplyGest, Ágora POS, Sage 50, a3ERP) y 7 ERPs en Beta/Piloto.',
         'Prevención de sobreventas mediante cálculo de stock disponible dinámico (DISSTO).',
         'Inyección atómica de pedidos web con desglose contable de bases, IVA y recargo de equivalencia.',
-        'Soporte nativo para High-Performance Order Storage (HPOS) en WooCommerce y PrestaShop.',
+        'Soporte nativo para WooCommerce (REST v3 + HPOS), PrestaShop 1.7/8/9, Shopify, Holded, Google Shopping y Asistente IA.',
         'Catálogo de 22 reglas de resolución de incidencias con deep-linking directo en la GUI del agente.',
         'Selector nativo de Windows (OpenFileDialog) en hilo STA y ventana desacoplada en modo Microsoft Edge App.',
         'Sistema de actualización silenciosa atómica (UpdateSwapper) con verificación anti-TOCTOU y rollback.'
