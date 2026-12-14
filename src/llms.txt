@@ -33,15 +33,28 @@
 - [Grupo Soto Automóvil](https://cristianjm.com/proyectos/grupo-soto-automovil/) — Portal B2B y CRM de movilidad comercial con numeración correlativa atómica de pedidos con Prisma transactions.
 - [VeltiaTrust](https://cristianjm.com/proyectos/veltiatrust/) — Infraestructura API eIDAS Zero-Storage de notarización digital sin almacenamiento residual.
 
-## Guías y Conectores Canónicos en Bentian ERP Bridge (bridge.cristianjm.com)
-- [Hub Multi-ERP y Cobertura España (12 ERPs · 17 CC.AA.)](https://bridge.cristianjm.com/conector-erp/) — Catálogo de 5 ERPs en producción (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP) y 7 en Beta.
+## Ecosistema, Guías Técnicas y Herramientas en Bentian ERP Bridge (bridge.cristianjm.com — 278 URLs)
+- [Hub Multi-ERP y Cobertura España (12 ERPs · 17 CC.AA.)](https://bridge.cristianjm.com/conector-erp/) — Ecosistema de 278 URLs técnicas con 5 ERPs en producción (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP) y 7 en Beta.
+- [Informe de Conectores ERP y Ecommerce en España 2026](https://bridge.cristianjm.com/informe-conectores-erp-ecommerce-espana-2026/) — Estudio técnico y comparativa de arquitecturas de sincronización ERP-tienda online en el mercado español.
 - [Conector ERP para Tienda Online](https://bridge.cristianjm.com/conector-erp-tienda-online/) — Arquitectura Local-First bidireccional sin abrir puertos.
-- [Conector Factusol PrestaShop 1.7, 8 y 9](https://bridge.cristianjm.com/factusol-prestashop/) — Webservice nativo, stock disponible DISSTO y tarifas.
-- [Conector Factusol WooCommerce](https://bridge.cristianjm.com/factusol-woocommerce/) — REST API v3 + HPOS sin bloqueos .laccdb.
-- [Factusol API REST Local en JSON](https://bridge.cristianjm.com/factusol-api-rest/) — Lectura concurrente OLEDB y pedidos atómicos.
-- [Conector Multi-ERP PrestaShop 1.7, 8 y 9](https://bridge.cristianjm.com/conector-erp-prestashop/) — Sincronización para 12 ERPs con PrestaShop.
+- [Conector Multi-ERP WooCommerce](https://bridge.cristianjm.com/conector-erp-woocommerce/) — REST API v3 + HPOS con stock disponible DISSTO y cuadre fiscal.
+- [Conector Multi-ERP PrestaShop 1.7, 8 y 9](https://bridge.cristianjm.com/conector-erp-prestashop/) — Webservice XML/REST para 12 ERPs con PrestaShop.
+- [Conector Multi-ERP Shopify](https://bridge.cristianjm.com/conector-erp-shopify/) — Sincronización GraphQL sin doble IVA ni desajustes de Recargo de Equivalencia.
+- [Conector Factusol WooCommerce](https://bridge.cristianjm.com/factusol-woocommerce/) · [Conector Factusol PrestaShop 1.7, 8 y 9](https://bridge.cristianjm.com/factusol-prestashop/) — Integración directa sin bloqueos `.laccdb` ni Error 3045.
+- **Guías Técnicas de API por ERP Local**:
+  - [Factusol API REST Local en JSON](https://bridge.cristianjm.com/factusol-api-rest/) — Lectura concurrente OLEDB y pedidos atómicos.
+  - [Ágora POS API REST](https://bridge.cristianjm.com/agora-pos-api-rest/) — Integración HTTP local, catálogo, matrices y sincronización de pedidos.
+  - [Sage 50 API SQL](https://bridge.cristianjm.com/sage50-api-sql/) — Arquitectura de conexión sobre SQL Server local para stock, tarifas y pedidos web.
+  - [SimplyGest API REST](https://bridge.cristianjm.com/simplygest-api-rest/) — Integración triple-modo (DBISAM, Access y REST) sin bloqueos operativos.
+  - [a3ERP API ActiveX](https://bridge.cristianjm.com/a3erp-api-activex/) — Enlace seguro sobre entornos Windows y SQL Server corporativos.
+- [Hub de 4 Herramientas Gratuitas B2B](https://bridge.cristianjm.com/herramientas/) — Utilidades interactivas sin registro para equipos técnicos, gerentes y gestores ecommerce:
+  - [Validador EAN-13 y GTIN para Google Shopping (GS1 Módulo 10)](https://bridge.cristianjm.com/herramientas/validador-ean-gtin-google-shopping/)
+  - [Calculadora de IVA y Recargo de Equivalencia](https://bridge.cristianjm.com/herramientas/calculadora-iva-recargo-equivalencia/)
+  - [Calculadora de Ahorro y ROI de Conector ERP](https://bridge.cristianjm.com/herramientas/calculadora-ahorro-conector-erp/)
+  - [Test Veri*Factu para Ecommerce](https://bridge.cristianjm.com/herramientas/test-verifactu-ecommerce/)
 - [Veri*Factu en Tienda Online conectada a ERP (Patrón No-SIF)](https://bridge.cristianjm.com/verifactu-tienda-online-erp/) — Cumplimiento RD 1007/2023 y RDL 43/2026 dejando la facturación legal intacta en el ERP.
 - [Documentación Técnica Oficial de Bentian](https://bridge.cristianjm.com/docs/) — 45 manuales de ingeniería, resolución Error 3045 y cuadre fiscal.
+- **Descubrimiento IA & Sitemap**: [llms.txt de Bentian](https://bridge.cristianjm.com/llms.txt) · [Sitemap XML](https://bridge.cristianjm.com/sitemap.xml)
 
 ## Contacto Directo Empresas
 - Teléfono y WhatsApp Business: +34 617 205 053 (https://wa.me/34617205053)

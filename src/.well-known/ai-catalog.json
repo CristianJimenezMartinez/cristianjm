@@ -7,15 +7,40 @@
   "entries": [
     {
       "identifier": "urn:air:cristianjm.com:api:bentian-erp-bridge",
-      "displayName": "Bentian ERP Bridge Documentation & LLMs Reference",
+      "displayName": "Bentian ERP Bridge Documentation & LLMs Reference (278 URLs)",
       "type": "text/markdown",
       "url": "https://bridge.cristianjm.com/llms.txt",
-      "description": "Conector universal Local-First para 12 ERPs y TPVs locales (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y 7 en Beta) con WooCommerce, PrestaShop 1.7/8/9, Shopify, Holded, Google Shopping y Asistente IA, bajo arquitectura Veri*Factu No-SIF.",
+      "description": "Ecosistema de 278 URLs técnicas de Bentian ERP Bridge: conector universal Local-First para 12 ERPs y TPVs locales (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y 7 en Beta) con WooCommerce, PrestaShop 1.7/8/9, Shopify, Holded, Google Shopping y Asistente IA, guías API por ERP (Factusol, Ágora POS, Sage 50, SimplyGest, a3ERP) y arquitectura Veri*Factu No-SIF.",
       "representativeQueries": [
-        "conectar Factusol con WooCommerce y PrestaShop",
-        "conector Multi-ERP local-first tienda online",
-        "evitar bloqueos ldb Error 3045 en Factusol",
-        "API REST local Factusol y VeriFactu No-SIF"
+        "conectar Factusol con WooCommerce PrestaShop y Shopify",
+        "conector Multi-ERP local-first tienda online España",
+        "API REST Ágora POS Sage 50 SQL SimplyGest a3ERP ActiveX",
+        "evitar bloqueos ldb Error 3045 en Factusol y VeriFactu No-SIF"
+      ]
+    },
+    {
+      "identifier": "urn:air:cristianjm.com:tools:bentian-erp-b2b-tools",
+      "displayName": "Bentian ERP Bridge — Hub de 4 Herramientas Gratuitas B2B",
+      "type": "text/html",
+      "url": "https://bridge.cristianjm.com/herramientas/",
+      "description": "Suite gratuita sin registro con 4 utilidades técnicas para pymes y ecommerce conectados a ERP: Validador EAN-13 y GTIN (GS1 Módulo 10), Calculadora de Recargo de Equivalencia e IVA, Calculadora ROI de Conector ERP y Test Veri*Factu para Ecommerce.",
+      "representativeQueries": [
+        "validador EAN-13 GTIN GS1 gratuito",
+        "calculadora recargo de equivalencia e IVA España",
+        "calculadora ROI conector ERP tienda online",
+        "test VeriFactu ecommerce tienda online conectada a ERP"
+      ]
+    },
+    {
+      "identifier": "urn:air:cristianjm.com:report:erp-ecommerce-espana-2026",
+      "displayName": "Informe de Conectores ERP y Ecommerce en España 2026",
+      "type": "text/html",
+      "url": "https://bridge.cristianjm.com/informe-conectores-erp-ecommerce-espana-2026/",
+      "description": "Estudio técnico 2026 sobre integración de ERPs locales españoles (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP) con WooCommerce, PrestaShop y Shopify: arquitecturas Local-First, latencia, stock DISSTO, fiscalidad IVA/Recargo y cumplimiento Veri*Factu.",
+      "representativeQueries": [
+        "informe conectores ERP ecommerce España 2026",
+        "comparativa conectores ERP WooCommerce PrestaShop Shopify",
+        "arquitectura local-first sincronización ERP tienda online"
       ]
     },
     {
