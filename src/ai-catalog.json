@@ -7,14 +7,14 @@
   "entries": [
     {
       "identifier": "urn:air:cristianjm.com:api:bentian-erp-bridge",
-      "displayName": "Bentian ERP Bridge Documentation & LLMs Reference (278 URLs)",
+      "displayName": "Bentian ERP Bridge Documentation & LLMs Reference (327 URLs)",
       "type": "text/markdown",
       "url": "https://bridge.cristianjm.com/llms.txt",
-      "description": "Ecosistema de 278 URLs técnicas de Bentian ERP Bridge: conector universal Local-First para 12 ERPs y TPVs locales (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP y 7 en Beta) con WooCommerce, PrestaShop 1.7/8/9, Shopify, Holded, Google Shopping y Asistente IA, guías API por ERP (Factusol, Ágora POS, Sage 50, SimplyGest, a3ERP) y arquitectura Veri*Factu No-SIF.",
+      "description": "Ecosistema de 327 URLs técnicas de Bentian ERP Bridge: conector universal Local-First para 12 ERPs y TPVs locales (Factusol, SimplyGest, Ágora POS, Sage 50, a3ERP + puente Sage Eurowin y 7 en Beta) con WooCommerce, PrestaShop 1.7/8/9, Shopify, Holded, 14 Marketplaces Mirakl España (Leroy Merlin, Obramat, PcComponentes, MediaMarkt, Worten, Fnac, Decathlon, Sprinter, Bulevip, Carrefour, El Corte Inglés, Conforama, Maisons du Monde y Douglas), 8 verticales sectoriales, 63 guías técnicas, programa de partners y arquitectura Veri*Factu No-SIF.",
       "representativeQueries": [
-        "conectar Factusol con WooCommerce PrestaShop y Shopify",
-        "conector Multi-ERP local-first tienda online España",
-        "API REST Ágora POS Sage 50 SQL SimplyGest a3ERP ActiveX",
+        "conectar Factusol Agora POS Sage 50 a3ERP con WooCommerce PrestaShop y Shopify",
+        "conector ERP 14 marketplaces Mirakl España Leroy Merlin Sprinter Obramat Worten Fnac",
+        "API REST Ágora POS Sage 50 SQL SimplyGest a3ERP ActiveX Eurowin",
         "evitar bloqueos ldb Error 3045 en Factusol y VeriFactu No-SIF"
       ]
     },
